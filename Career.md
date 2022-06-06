@@ -1,1 +1,0 @@
-narrative version of a resume here
