@@ -11,7 +11,7 @@ My military career began at Fort Campbell, Kentucky. During my time there, I ser
 ## **CMS CyberVets**
 Currently, I am using a DoD Skillbridge program to intern at the Centers for Medicare & Medicaid Services (CMS) in their CyberVets program. The program allows veterans with little to no IT experience to build proficiency in network fundamentals, Linux and Windows operating systems. The program covers standard cyber security challenges organizations face through a "boot camp" or "fire hose" exposure method.
 ## **Future Goals**
-_My short-term goal after completing the CMS CyberVets program is to transition into a position within a Cyber Security Operations Center as an Analyst or an Information System Security Manager position. 
+My short-term goal after completing the CMS CyberVets program is to transition into a position within a Cyber Security Operations Center as an Analyst or an Information System Security Manager position. 
 
 One assumption I had entering the program is confirmed. Cyber security is a field where lifelong learning is required. As technology continues to advance rapidly, so do threats against it. 
 
