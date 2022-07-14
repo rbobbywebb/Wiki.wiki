@@ -51,7 +51,7 @@
 - Deployed to OIF as an Army Infantry Company Executive Officer 
 - Deployed to OIF as an Army Infantry Platoon Leader
 
-##EDUCATION 
-###Master of Science (M.S.) | Organizational Leadership | Central Michigan University | MT Pleasant, MI
-###Bachelor of Science (B.S.) | Criminal Justice | North Georgia College | Dahlonega, GA
+## EDUCATION 
+- ### Master of Science (M.S.) | Organizational Leadership | Central Michigan University | MT Pleasant, MI
+- ### Bachelor of Science (B.S.) | Criminal Justice | North Georgia College | Dahlonega, GA
 
