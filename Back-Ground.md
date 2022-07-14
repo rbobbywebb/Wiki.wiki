@@ -6,7 +6,7 @@ In 2014 I earned a Master's of Science in Organizational Leadership from Central
 
 ## **Army Career**
 My military career began at Fort Campbell, Kentucky. During my time there, I served in various leadership roles spending over twenty-one months deployed to Iraq in support of the Global War on Terrorism (GWOT). I departed Fort Campbell and spent eighteen months at Fort Bragg, NC, completing the Army's Special Forces Qualification Course. After the course, I was assigned to 5th Special Forces Group and deployed to Iraq, Lebanon, and Jordan to support State Department train, equip, advise, and accompany efforts. After this, I served as a training developer and program director at one of the Army's national training centers and the Special Forces Qualification Course. My next assignment was on the Army Staff in the Pentagon integrating special operations equipping and manning requirements into the overall Army budget. I was then assigned to Fort Lewis, Washington, where I served in business development and program manager roles across Thailand, the Philippines, and Singapore. In the last chapter of my Army career, I spent time in Bahrain, Kuwait, United Arab Emirates, Qatar, and Iraq directing operations and managing infrastructure requirements for an 800-person special operations organization. 
-                ![ERB 1 1](https://user-images.githubusercontent.com/106774935/178799915-d0a67e33-aa99-4439-a14e-bc94bc0e31d8.JPG)
+                ![ERB 1 2](https://user-images.githubusercontent.com/106774935/179067664-3a2f7353-bafb-49a0-9f16-f594185056ae.png)
 
 
 
