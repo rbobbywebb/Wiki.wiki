@@ -1,4 +1,4 @@
-# Former Special Forcers Operator looking for a Program/Project Management Role
+## Former Special Forcers Operator looking for a Program/Project Management Role
 ## A uniquely trained Army Green Beret with a TS/SCI clearance that excels in defining requirements and roadmaps while communicating across functional teams and cultures to establish strategies, processes and metrics to achieve objectives. Master’s of Science in Organizational leadership and extremely comfortable with a fluid and fast-paced environment to remain on schedule and budget. Working on GSEC and IT fundamentals certifications.
 
 - Organizational Leadership
@@ -13,7 +13,7 @@
 - Strategic Planning
 - Operational & Strategic Briefer
 
-# PROFESSIONAL EXPERIENCE
+## PROFESSIONAL EXPERIENCE
 ## Program Manager
 ## I Corps, Joint Base Lewis McChord, WA 		                        		09/2021 – Present
 - Facilitates short and long-term training and engagement strategies of I Corps elements and partner force nations across Southeast Asia. 
