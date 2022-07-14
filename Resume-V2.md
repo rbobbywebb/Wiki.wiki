@@ -19,7 +19,7 @@
 - Routinely leads the coordination and execution of cross-functional teams of military, governmental agencies, and civilian corporations in the accomplishment of G-5 objectives and requirements.
 - Develops engagement strategies for General Officers for approval and execution.
 
-### Chief of Staff, Joint Special Operations Air Component Central Al Udeid Air Base, Qatar					           			01/2021 – 08/2021
+### Chief of Staff, Joint Special Operations Air Component Central, Qatar		           			01/2021 – 08/2021
 - Supervised, directed, and coordinated operations for over 800 special operations service members across seven countries in the Middle East.  
 - Led relocation efforts for five organizations in four countries requiring host nation ministry of defense and State Department agreements. 
 - Oversaw the largest command and control suite upgrade in the past decade. 
