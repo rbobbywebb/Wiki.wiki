@@ -16,7 +16,7 @@
 
 ### Program Manager, I Corps, Joint Base Lewis McChord, WA 		                        		09/2021 – Present
 - Facilitates short and long-term training and engagement strategies of I Corps elements and partner force nations across Southeast Asia. 
-- Routinely leads the coordination and execution of cross-functional teams of military, governmental agencies, and civilian corporations in the accomplishment of G-5 objectives and requirements.
+- Routinely leads the coordination and execution of cross-functional teams of military, governmental agencies, and civilian corporations in the accomplishment of organizational objectives and requirements.
 - Develops engagement strategies for General Officers for approval and execution.
 
 ### Chief of Staff, Joint Special Operations Air Component Central, Qatar		           			01/2021 – 08/2021
